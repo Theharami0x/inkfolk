@@ -53,8 +53,8 @@ function pageHead(page, siteUrl) {
 
 export default defineConfig(({command, mode}) => {
   if (command !== 'build') return {};
-  const env = loadEnv(mode, process.cwd(), 'SITE_URL');
-  const siteUrl = publicSiteUrl(env.SITE_URL);
+  const env = loadEnv(mode, process.cwd(), '');
+  const siteUrl = publicSiteUrl(process.env.SITE_URL || env.SITE_URL || env.VITE_SITE_URL);
   return {
     plugins: [{
       name: 'static-page-entries',
