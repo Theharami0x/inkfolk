@@ -1,0 +1,16 @@
+.socials {
+  display: flex;
+  gap: 0.6rem;
+}
+.socials a {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #aa918a;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.socials svg {
+  width: 22px;
+  height: 22px;
+}

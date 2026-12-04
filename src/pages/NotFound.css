@@ -1,0 +1,9 @@
+.missing-page {
+  padding-block: clamp(5rem, 11vw, 10rem);
+}
+.missing-page > p:not(.kicker) {
+  max-width: 420px;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  color: var(--muted);
+}

@@ -1,0 +1,17 @@
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 2.2rem;
+  font-weight: 780;
+  letter-spacing: -0.085em;
+  line-height: 1;
+}
+.brand svg {
+  width: 2.15rem;
+  height: 2.2rem;
+  color: var(--red);
+}
+.brand b {
+  color: var(--red);
+}
